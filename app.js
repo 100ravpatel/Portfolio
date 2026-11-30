@@ -142,7 +142,7 @@ if (knowledgeModalForm) {
         knowledgeLoginStatus.textContent = welcomeMessage;
         knowledgeLoginStatus.classList.remove('hidden', 'border-red-400/40', 'bg-red-400/10');
         window.setTimeout(() => {
-            window.location.href = 'https://wasteofbyte.github.io/Snowflake_interview_prep/';
+            window.location.href = 'https://wasteofbyte.github.io/SF_Prep/';
         }, 1600);
     });
 }
