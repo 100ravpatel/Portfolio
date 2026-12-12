@@ -65,10 +65,10 @@
             <div class="nav-popover-wrap">
                 <button type="button" class="nav-popover-trigger hover:text-white transition-colors" aria-haspopup="true" aria-describedby="knowledge-nav-panel">Knowledge Base</button>
                 <div id="knowledge-nav-panel" class="nav-popover" role="region" aria-label="Knowledge Base access options">
-                    <p class="font-display text-sm font-semibold text-white">Snowflake Knowledge Base</p>
-                    <p class="text-xs text-slate-300 leading-relaxed mt-2">This content is access controlled. Access the light version for a quick overview. And for the complete material, please raise an access request.</p>
+                    <p class="font-display text-sm font-semibold text-white">Data Engineering Knowledge Base</p>
+                    <p class="text-xs text-slate-300 leading-relaxed mt-2">Open the lite version for a quick overview, or launch the full Knowledge Base with free preview lessons and built-in sign-in for complete access.</p>
                     <a href="https://100ravpatel.github.io/Snowflake-cheet-sheet/" target="_blank" rel="noopener noreferrer" class="nav-popover-link nav-popover-lite">Access lite material <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i></a>
-                    <button type="button" class="nav-popover-link nav-popover-request" data-open-knowledge-login>Access full material <i data-lucide="lock-keyhole" class="w-3.5 h-3.5" aria-hidden="true"></i></button>
+                    <a href="https://wasteofbyte.github.io/SF_Prep/" target="_blank" rel="noopener noreferrer" class="nav-popover-link nav-popover-request">Access full material <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i></a>
                 </div>
             </div>
             <a href="Saurav_Patel.pdf" download="Saurav_Patel.pdf" class="px-3.5 py-1.5 rounded-full border border-snow/50 text-snow hover:bg-snow hover:text-dark transition-all">Download resume</a>
@@ -86,9 +86,9 @@
         <a href="#certifications" class="mobile-nav-link"><span>Certifications</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
         <div class="mobile-knowledge">
             <span class="mobile-knowledge-label"><i data-lucide="book-open-check" aria-hidden="true"></i> Knowledge Base</span>
-            <p>Snowflake learning material and interview preparation.</p>
+            <p>Snowflake, dbt, SQL, Databricks &amp; Airflow learning material and interview prep.</p>
             <a href="https://100ravpatel.github.io/Snowflake-cheet-sheet/" target="_blank" rel="noopener noreferrer" class="mobile-nav-action mobile-nav-action-primary">Access lite material <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
-            <button type="button" class="mobile-nav-action" data-open-knowledge-login>Access full material <i data-lucide="lock-keyhole" aria-hidden="true"></i></button>
+            <a href="https://wasteofbyte.github.io/SF_Prep/" target="_blank" rel="noopener noreferrer" class="mobile-nav-action">Access full material <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
         </div>
         <a href="Saurav_Patel.pdf" download="Saurav_Patel.pdf" class="mobile-nav-link"><span>Download resume</span><i data-lucide="download" aria-hidden="true"></i></a>
         <a href="#contact" class="mobile-nav-link mobile-nav-contact"><span>Contact</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
@@ -314,15 +314,15 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
                 <a href="https://achieve.snowflake.com/0ed804d3-e19e-4d3a-8e34-fdfb7d345e31#acc.tFnq7Sr8"
                    target="_blank" rel="noopener noreferrer"
-                   aria-label="View Snowflake certification credential (opens in a new tab)"
+                   aria-label="View SnowPro Core Certification credential (opens in a new tab)"
                    class="cert-card apple-card group flex flex-col sm:flex-row items-center gap-6 p-6 sm:p-8 rounded-3xl h-full">
-                    <div class="w-28 h-28 shrink-0 flex items-center justify-center rounded-2xl bg-white/5 border border-white/10 text-snow" role="img" aria-label="Snowflake credential">
+                    <div class="w-28 h-28 shrink-0 flex items-center justify-center rounded-2xl bg-white/5 border border-white/10 text-snow" role="img" aria-label="SnowPro Core Certification credential">
                         <i data-lucide="snowflake" class="w-14 h-14" aria-hidden="true"></i>
                     </div>
                     <div class="text-center sm:text-left space-y-2">
                         <p class="font-mono text-[11px] uppercase tracking-widest text-snow">Snowflake</p>
-                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white leading-snug">Snowflake Certification</h3>
-                        <p class="text-xs text-slate-400 leading-relaxed">Verified Snowflake credential.</p>
+                        <h3 class="font-display text-xl sm:text-2xl font-bold text-white leading-snug">SnowPro Core Certification</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Verified Snowflake SnowPro Core credential.</p>
                         <span class="inline-flex items-center gap-1.5 pt-1 text-xs font-mono text-snow group-hover:text-white transition-colors">
                                 <i data-lucide="badge-check" class="w-4 h-4" aria-hidden="true"></i> View credential
                                 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true"></i>
@@ -368,28 +368,6 @@
             </div>
         </div>
     </section>
-
-    <div id="knowledge-login-modal" class="knowledge-login-modal" aria-hidden="true">
-        <section class="knowledge-login-dialog apple-card rounded-3xl p-7 sm:p-9" role="dialog" aria-modal="true" aria-labelledby="knowledge-login-title">
-            <button type="button" class="knowledge-login-close" data-close-knowledge-login aria-label="Close login window"><i data-lucide="x" aria-hidden="true"></i></button>
-            <p class="font-mono text-xs uppercase tracking-widest text-snow mb-2">FULL LEARNING MATERIAL</p>
-            <h2 id="knowledge-login-title" class="font-display text-2xl sm:text-3xl font-bold mb-2">Sign in to continue</h2>
-            <p class="text-slate-300 text-sm mb-6">Enter your login ID and password to open the full version with labs.</p>
-            <form id="knowledge-modal-login-form" class="space-y-4">
-                <div>
-                    <label for="knowledge-modal-user" class="block text-xs font-mono uppercase text-slate-300 mb-1.5">Login ID</label>
-                    <input id="knowledge-modal-user" type="text" autocomplete="username" required placeholder="Enter your login ID" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-snow transition-colors">
-                </div>
-                <div>
-                    <label for="knowledge-modal-password" class="block text-xs font-mono uppercase text-slate-300 mb-1.5">Password</label>
-                    <input id="knowledge-modal-password" type="password" autocomplete="current-password" required placeholder="Enter your password" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-snow transition-colors">
-                </div>
-                <button type="submit" class="w-full py-3 px-5 rounded-xl bg-snow text-dark font-display font-bold text-sm hover:bg-white transition-colors">Login and open full material</button>
-            </form>
-            <p id="knowledge-login-status" class="hidden mt-5 rounded-xl border border-snow/30 bg-snow/10 p-4 text-sm text-slate-100" role="status" aria-live="polite"></p>
-            <p class="text-slate-400 text-xs mt-5">Need access? <a href="#contact" data-close-knowledge-login class="text-snow underline">Ask for access</a>.</p>
-        </section>
-    </div>
 
     <!-- CHAPTER 7: CONTACT FORM -->
     <section id="contact" class="scroll-section min-h-screen flex items-center py-24 px-6">
